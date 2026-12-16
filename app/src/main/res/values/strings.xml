@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zoldynamic</string>
+    <string name="notification_listener_label">Zoldynamic Island Listener</string>
+    <string name="overlay_channel_name">Zoldynamic Overlay</string>
+    <string name="overlay_channel_desc">Menjaga Dynamic Island Liquid Glass tetap aktif di layar.</string>
+    <string name="overlay_notif_title">Zoldynamic Aktif</string>
+    <string name="overlay_notif_body_standard">Mode Standar • Efek Liquid Glass aktif</string>
+    <string name="overlay_notif_body_eco">Mode Hemat • Optimasi konsumsi daya aktif</string>
+</resources>

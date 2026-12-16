@@ -1,0 +1,6 @@
+{
+  "name": "Zoldynamic",
+  "description": "Monochrome liquid-glass Dynamic Island overlay with clear standing water refraction, live music, notification, and volume detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
